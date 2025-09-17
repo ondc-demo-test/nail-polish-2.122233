@@ -1,0 +1,8 @@
+version: "3"
+services:
+  backend:
+    container_name: nail-polish-2.122233
+    build: .
+    ports:
+      - 1174:8000
+    restart: always
